@@ -1,0 +1,6 @@
+@DESAFIO___AGENDAMENTO_DE_TAREFAS_EF_HostAddress = http://localhost:5021
+
+GET {{DESAFIO___AGENDAMENTO_DE_TAREFAS_EF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
